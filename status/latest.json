@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T23:37:00.638180+00:00",
+  "checked_at": "2026-11-29T23:51:03.096822+00:00",
   "ok": false,
   "results": [
     {
@@ -11,27 +11,27 @@
       "check": "Backend running current code",
       "ok": true,
       "detail": {
-        "booted": "2026-11-29T23:36:59.700Z",
+        "booted": "2026-11-29T23:37:27.640Z",
         "changed_since_boot": [],
-        "checked": "2026-11-29T23:36:59.700Z",
+        "checked": "2026-11-29T23:37:27.640Z",
         "last_restart": null,
         "up_to_date": true
       }
     },
     {
       "check": "Core feeds collected in the last 30 min",
-      "ok": false,
+      "ok": true,
       "detail": {
-        "latest_check_at": "2026-11-29T17:44:12.811Z",
-        "healthy": 0,
+        "latest_check_at": "2026-11-29T23:46:31.705Z",
+        "healthy": 156,
         "feeds": 179
       }
     },
     {
       "check": "All 8 global feed shards ran in the last 20 min",
-      "ok": false,
+      "ok": true,
       "detail": {
-        "fresh_shards": 4,
+        "fresh_shards": 8,
         "of": 8,
         "expected": 8,
         "feeds": 15933
@@ -41,18 +41,18 @@
       "check": "At least 200 headlines collected in the last hour",
       "ok": true,
       "detail": {
-        "headlines_1h": 365,
-        "headlines_24h": 7008,
-        "outlets_24h": 965
+        "headlines_1h": 847,
+        "headlines_24h": 14249,
+        "outlets_24h": 1797
       }
     },
     {
       "check": "Global Pulse 100 rebuilt in the last 60 min",
-      "ok": false,
+      "ok": true,
       "detail": {
-        "updated": "2026-11-29 17:35:36.758Z",
-        "events": 187,
-        "reports": 4183
+        "updated": "2026-11-29 23:40:27.381Z",
+        "events": 170,
+        "reports": 4664
       }
     },
     {
@@ -67,15 +67,15 @@
       "check": "Feed discovery ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-11-29T23:34:41.482Z",
-        "found": 10378
+        "at": "2026-11-29T23:49:47.922Z",
+        "found": 10379
       }
     },
     {
       "check": "Story Hub pictures job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-11-29T23:36:01.582Z",
+        "at": "2026-11-29T23:51:02.301Z",
         "filled_total": 60411
       }
     },
@@ -83,8 +83,8 @@
       "check": "Outlet names job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-11-29T23:36:10.050Z",
-        "sites_with_name": 12305
+        "at": "2026-11-29T23:46:31.513Z",
+        "sites_with_name": 12314
       }
     },
     {
