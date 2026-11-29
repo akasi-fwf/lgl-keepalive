@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T23:08:41.692791+00:00",
+  "checked_at": "2026-11-29T23:22:45.666153+00:00",
   "ok": false,
   "results": [
     {
@@ -51,55 +51,58 @@
     },
     {
       "check": "Ingest watchdog reports healthy",
-      "ok": false,
-      "detail": "HTTP Error 502: Bad Gateway"
+      "ok": true,
+      "detail": {
+        "last_restart": null,
+        "state": "young"
+      }
     },
     {
       "check": "Feed discovery ran in the last 30 min",
       "ok": false,
       "detail": {
-        "at": null,
-        "found": null
+        "at": "2026-11-29T17:49:57.340Z",
+        "found": 10376
       }
     },
     {
       "check": "Story Hub pictures job ran in the last 30 min",
       "ok": false,
       "detail": {
-        "at": null,
-        "filled_total": null
+        "at": "2026-11-29T17:51:01.335Z",
+        "filled_total": 60411
       }
     },
     {
       "check": "Outlet names job ran in the last 30 min",
       "ok": false,
       "detail": {
-        "at": null,
-        "sites_with_name": null
+        "at": "2026-11-29T17:36:50.394Z",
+        "sites_with_name": 12306
       }
     },
     {
       "check": "Sitemaps are served",
-      "ok": false,
+      "ok": true,
       "detail": {
         "site": 200,
-        "places_and_stories": 0,
-        "urls": 0
+        "places_and_stories": 200,
+        "urls": 6506
       }
     },
     {
       "check": "Story Hubs built in the last 45 min",
       "ok": false,
       "detail": {
-        "ran": null,
-        "created": null
+        "ran": "2026-11-28T12:52:00.001Z",
+        "created": 37
       }
     },
     {
       "check": "Live wire has at least 100 stories",
-      "ok": false,
+      "ok": true,
       "detail": {
-        "items": 0
+        "items": 300
       }
     }
   ]
