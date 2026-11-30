@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-11-30T21:18:30.311688+00:00",
-  "ok": true,
+  "checked_at": "2026-11-30T21:32:33.235107+00:00",
+  "ok": false,
   "results": [
     {
       "check": "Website loads",
@@ -9,20 +9,22 @@
     },
     {
       "check": "Backend running current code",
-      "ok": true,
+      "ok": false,
       "detail": {
-        "booted": "2026-11-30T21:03:38.896Z",
-        "changed_since_boot": [],
-        "checked": "2026-11-30T21:03:38.896Z",
+        "booted": "2026-11-30T21:28:55.908Z",
+        "changed_since_boot": [
+          "lgl_opps.pb.js"
+        ],
+        "checked": "2026-11-30T21:28:55.908Z",
         "last_restart": null,
-        "up_to_date": true
+        "up_to_date": false
       }
     },
     {
       "check": "Core feeds collected in the last 30 min",
       "ok": true,
       "detail": {
-        "latest_check_at": "2026-11-30T21:18:14.880Z",
+        "latest_check_at": "2026-11-30T21:22:49.364Z",
         "healthy": 159,
         "feeds": 179
       }
@@ -41,9 +43,9 @@
       "check": "At least 200 headlines collected in the last hour",
       "ok": true,
       "detail": {
-        "headlines_1h": 902,
-        "headlines_24h": 200125,
-        "outlets_24h": 12543
+        "headlines_1h": 691,
+        "headlines_24h": 199858,
+        "outlets_24h": 12547
       }
     },
     {
@@ -67,7 +69,7 @@
       "check": "Feed discovery ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-11-30T21:15:05.998Z",
+        "at": "2026-11-30T21:30:21.928Z",
         "found": 10440
       }
     },
@@ -75,16 +77,16 @@
       "check": "Story Hub pictures job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-11-30T21:16:01.588Z",
-        "filled_total": 61922
+        "at": "2026-11-30T21:31:09.649Z",
+        "filled_total": 61924
       }
     },
     {
       "check": "Outlet names job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-11-30T21:16:41.151Z",
-        "sites_with_name": 12310
+        "at": "2026-11-30T21:26:42.170Z",
+        "sites_with_name": 12312
       }
     },
     {
