@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T03:40:26.917952+00:00",
+  "checked_at": "2026-12-01T03:54:41.590407+00:00",
   "ok": false,
   "results": [
     {
@@ -11,19 +11,19 @@
       "check": "Backend running current code",
       "ok": true,
       "detail": {
-        "booted": "2026-12-01T03:39:30.235Z",
+        "booted": "2026-12-01T03:54:00.606Z",
         "changed_since_boot": [],
-        "checked": "2026-12-01T03:39:30.235Z",
+        "checked": "2026-12-01T03:54:00.606Z",
         "last_restart": null,
         "up_to_date": true
       }
     },
     {
       "check": "Core feeds collected in the last 30 min",
-      "ok": true,
+      "ok": false,
       "detail": {
         "latest_check_at": "2026-12-01T03:16:39.147Z",
-        "healthy": 158,
+        "healthy": 0,
         "feeds": 179
       }
     },
@@ -41,9 +41,9 @@
       "check": "At least 200 headlines collected in the last hour",
       "ok": true,
       "detail": {
-        "headlines_1h": 537,
-        "headlines_24h": 221900,
-        "outlets_24h": 13196
+        "headlines_1h": 591,
+        "headlines_24h": 221465,
+        "outlets_24h": 13188
       }
     },
     {
@@ -67,8 +67,8 @@
       "check": "Feed discovery ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-01T03:20:01.953Z",
-        "found": 10453
+        "at": "2026-12-01T03:50:01.520Z",
+        "found": 10454
       }
     },
     {
