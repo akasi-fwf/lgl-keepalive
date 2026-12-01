@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T21:08:27.562255+00:00",
+  "checked_at": "2026-12-01T21:22:46.590909+00:00",
   "ok": false,
   "results": [
     {
@@ -11,9 +11,9 @@
       "check": "Backend running current code",
       "ok": true,
       "detail": {
-        "booted": "2026-12-01T21:08:22.781Z",
+        "booted": "2026-12-01T21:18:25.402Z",
         "changed_since_boot": [],
-        "checked": "2026-12-01T21:08:22.781Z",
+        "checked": "2026-12-01T21:18:25.402Z",
         "last_restart": null,
         "up_to_date": true
       }
@@ -22,7 +22,7 @@
       "check": "Core feeds collected in the last 30 min",
       "ok": true,
       "detail": {
-        "latest_check_at": "2026-12-01T21:06:50.371Z",
+        "latest_check_at": "2026-12-01T21:21:35.801Z",
         "healthy": 158,
         "feeds": 179
       }
@@ -41,8 +41,8 @@
       "check": "At least 200 headlines collected in the last hour",
       "ok": true,
       "detail": {
-        "headlines_1h": 2443,
-        "headlines_24h": 206593,
+        "headlines_1h": 1975,
+        "headlines_24h": 206650,
         "outlets_24h": 13180
       }
     },
@@ -50,9 +50,9 @@
       "check": "Global Pulse 100 rebuilt in the last 60 min",
       "ok": true,
       "detail": {
-        "updated": "2026-12-01 20:50:33.310Z",
-        "events": 331,
-        "reports": 6189
+        "updated": "2026-12-01 21:15:34.464Z",
+        "events": 328,
+        "reports": 6171
       }
     },
     {
@@ -67,7 +67,7 @@
       "check": "Feed discovery ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-01T21:05:00.358Z",
+        "at": "2026-12-01T21:20:04.062Z",
         "found": 10481
       }
     },
@@ -75,16 +75,16 @@
       "check": "Story Hub pictures job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-01T21:06:00.840Z",
-        "filled_total": 63315
+        "at": "2026-12-01T21:21:00.892Z",
+        "filled_total": 63319
       }
     },
     {
       "check": "Outlet names job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-01T21:06:34.596Z",
-        "sites_with_name": 12362
+        "at": "2026-12-01T21:16:08.531Z",
+        "sites_with_name": 12346
       }
     },
     {
