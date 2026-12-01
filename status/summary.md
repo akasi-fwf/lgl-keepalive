@@ -1,17 +1,17 @@
-Checked 2026-12-01 13:20 UTC
+Checked 2026-12-01 13:34 UTC
 
 | Check | Result | Detail |
 |---|---|---|
 | Website loads | ✅ | `"HTTP 200"` |
-| Backend running current code | ✅ | `{"booted": "2026-12-01T13:16:17.886Z", "changed_since_boot": [], "checked": "2026-12-01T13:16:17.886Z", "last_restart": null, "up_to_date": true}` |
-| Core feeds collected in the last 30 min | ✅ | `{"latest_check_at": "2026-12-01T13:11:33.920Z", "healthy": 158, "feeds": 179}` |
+| Backend running current code | ✅ | `{"booted": "2026-12-01T13:30:06.590Z", "changed_since_boot": [], "checked": "2026-12-01T13:30:06.590Z", "last_restart": null, "up_to_date": true}` |
+| Core feeds collected in the last 30 min | ✅ | `{"latest_check_at": "2026-12-01T13:21:42.108Z", "healthy": 157, "feeds": 179}` |
 | All 8 global feed shards ran in the last 20 min | ✅ | `{"fresh_shards": 8, "of": 8, "expected": 8, "feeds": 15933}` |
-| At least 200 headlines collected in the last hour | ✅ | `{"headlines_1h": 2279, "headlines_24h": 192156, "outlets_24h": 12726}` |
+| At least 200 headlines collected in the last hour | ✅ | `{"headlines_1h": 2909, "headlines_24h": 193106, "outlets_24h": 12778}` |
 | Global Pulse 100 rebuilt in the last 60 min | ✅ | `{"updated": "2026-12-01 13:15:33.589Z", "events": 381, "reports": 6187}` |
 | Ingest watchdog reports healthy | ✅ | `{"last_restart": null, "state": "young"}` |
-| Feed discovery ran in the last 30 min | ✅ | `{"at": "2026-12-01T13:19:57.506Z", "found": 10472}` |
-| Story Hub pictures job ran in the last 30 min | ✅ | `{"at": "2026-12-01T13:11:07.664Z", "filled_total": 62735}` |
+| Feed discovery ran in the last 30 min | ✅ | `{"at": "2026-12-01T13:25:00.878Z", "found": 10472}` |
+| Story Hub pictures job ran in the last 30 min | ✅ | `{"at": "2026-12-01T13:31:15.657Z", "filled_total": 62763}` |
 | Outlet names job ran in the last 30 min | ✅ | `{"at": "2026-12-01T13:06:06.685Z", "sites_with_name": 12339}` |
 | Sitemaps are served | ✅ | `{"site": 200, "places_and_stories": 200, "urls": 6506}` |
-| Story Hubs built in the last 45 min | ❌ | `{"ran": "2026-12-01T08:52:00.001Z", "created": 36}` |
+| Story Hubs built in the last 45 min | ✅ | `{"ran": "2026-12-01T13:22:00.001Z", "created": 29}` |
 | Live wire has at least 100 stories | ✅ | `{"items": 300}` |
