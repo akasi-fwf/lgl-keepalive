@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-01T04:08:45.263794+00:00",
-  "ok": false,
+  "checked_at": "2026-12-01T04:22:54.711803+00:00",
+  "ok": true,
   "results": [
     {
       "check": "Website loads",
@@ -11,9 +11,9 @@
       "check": "Backend running current code",
       "ok": true,
       "detail": {
-        "booted": "2026-12-01T03:56:36.522Z",
+        "booted": "2026-12-01T04:18:40.553Z",
         "changed_since_boot": [],
-        "checked": "2026-12-01T03:56:36.522Z",
+        "checked": "2026-12-01T04:18:40.553Z",
         "last_restart": null,
         "up_to_date": true
       }
@@ -22,8 +22,8 @@
       "check": "Core feeds collected in the last 30 min",
       "ok": true,
       "detail": {
-        "latest_check_at": "2026-12-01T04:06:37.845Z",
-        "healthy": 156,
+        "latest_check_at": "2026-12-01T04:21:38.016Z",
+        "healthy": 159,
         "feeds": 179
       }
     },
@@ -41,9 +41,9 @@
       "check": "At least 200 headlines collected in the last hour",
       "ok": true,
       "detail": {
-        "headlines_1h": 914,
-        "headlines_24h": 220975,
-        "outlets_24h": 13181
+        "headlines_1h": 1358,
+        "headlines_24h": 221316,
+        "outlets_24h": 13194
       }
     },
     {
@@ -67,7 +67,7 @@
       "check": "Feed discovery ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-01T04:05:00.723Z",
+        "at": "2026-12-01T04:20:00.805Z",
         "found": 10455
       }
     },
@@ -75,8 +75,8 @@
       "check": "Story Hub pictures job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-01T04:06:00.672Z",
-        "filled_total": 62254
+        "at": "2026-12-01T04:21:00.446Z",
+        "filled_total": 62270
       }
     },
     {
@@ -98,10 +98,10 @@
     },
     {
       "check": "Story Hubs built in the last 45 min",
-      "ok": false,
+      "ok": true,
       "detail": {
-        "ran": "2026-12-01T02:07:00.001Z",
-        "created": 39
+        "ran": "2026-12-01T04:07:00.001Z",
+        "created": 16
       }
     },
     {
