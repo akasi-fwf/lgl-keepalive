@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T11:46:35.175128+00:00",
+  "checked_at": "2026-12-02T12:00:51.392749+00:00",
   "ok": false,
   "results": [
     {
@@ -11,9 +11,9 @@
       "check": "Backend running current code",
       "ok": true,
       "detail": {
-        "booted": "2026-12-02T11:42:27.496Z",
+        "booted": "2026-12-02T11:56:31.850Z",
         "changed_since_boot": [],
-        "checked": "2026-12-02T11:42:27.496Z",
+        "checked": "2026-12-02T11:56:31.850Z",
         "last_restart": null,
         "up_to_date": true
       }
@@ -22,16 +22,16 @@
       "check": "Core feeds collected in the last 30 min",
       "ok": true,
       "detail": {
-        "latest_check_at": "2026-12-02T11:24:44.824Z",
-        "healthy": 48,
+        "latest_check_at": "2026-12-02T11:49:28.192Z",
+        "healthy": 30,
         "feeds": 179
       }
     },
     {
       "check": "All 8 global feed shards ran in the last 20 min",
-      "ok": false,
+      "ok": true,
       "detail": {
-        "fresh_shards": 4,
+        "fresh_shards": 8,
         "of": 8,
         "expected": 8,
         "feeds": 15933
@@ -41,9 +41,9 @@
       "check": "At least 200 headlines collected in the last hour",
       "ok": true,
       "detail": {
-        "headlines_1h": 387,
-        "headlines_24h": 192157,
-        "outlets_24h": 12607
+        "headlines_1h": 330,
+        "headlines_24h": 190716,
+        "outlets_24h": 12561
       }
     },
     {
@@ -67,24 +67,24 @@
       "check": "Feed discovery ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-02T11:45:11.911Z",
-        "found": 10499
+        "at": "2026-12-02T12:00:14.944Z",
+        "found": 10501
       }
     },
     {
       "check": "Story Hub pictures job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-02T11:36:42.733Z",
-        "filled_total": 63909
+        "at": "2026-12-02T11:51:21.040Z",
+        "filled_total": 63910
       }
     },
     {
       "check": "Outlet names job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-02T11:36:42.859Z",
-        "sites_with_name": 12370
+        "at": "2026-12-02T11:46:57.576Z",
+        "sites_with_name": 12371
       }
     },
     {
