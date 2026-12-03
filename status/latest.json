@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-03T16:05:57.470108+00:00",
-  "ok": true,
+  "checked_at": "2026-12-03T16:20:12.658794+00:00",
+  "ok": false,
   "results": [
     {
       "check": "Website loads",
@@ -11,9 +11,9 @@
       "check": "Backend running current code",
       "ok": true,
       "detail": {
-        "booted": "2026-12-03T16:03:11.768Z",
+        "booted": "2026-12-03T16:20:06.542Z",
         "changed_since_boot": [],
-        "checked": "2026-12-03T16:03:11.768Z",
+        "checked": "2026-12-03T16:20:06.542Z",
         "last_restart": null,
         "up_to_date": true
       }
@@ -29,9 +29,9 @@
     },
     {
       "check": "All 8 global feed shards ran in the last 20 min",
-      "ok": true,
+      "ok": false,
       "detail": {
-        "fresh_shards": 8,
+        "fresh_shards": 3,
         "of": 8,
         "expected": 8,
         "feeds": 15933
@@ -41,9 +41,9 @@
       "check": "At least 200 headlines collected in the last hour",
       "ok": true,
       "detail": {
-        "headlines_1h": 2762,
-        "headlines_24h": 221350,
-        "outlets_24h": 12903
+        "headlines_1h": 2201,
+        "headlines_24h": 219956,
+        "outlets_24h": 12861
       }
     },
     {
@@ -67,7 +67,7 @@
       "check": "Feed discovery ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-03T16:05:02.498Z",
+        "at": "2026-12-03T16:14:52.045Z",
         "found": 10547
       }
     },
@@ -75,7 +75,7 @@
       "check": "Story Hub pictures job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-03T16:01:00.861Z",
+        "at": "2026-12-03T16:16:01.136Z",
         "filled_total": 66167
       }
     },
@@ -83,8 +83,8 @@
       "check": "Outlet names job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-03T15:56:09.359Z",
-        "sites_with_name": 12403
+        "at": "2026-12-03T16:16:11.851Z",
+        "sites_with_name": 12389
       }
     },
     {
