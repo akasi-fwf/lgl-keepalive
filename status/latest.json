@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T16:20:12.658794+00:00",
+  "checked_at": "2026-12-03T16:34:16.830045+00:00",
   "ok": false,
   "results": [
     {
@@ -11,9 +11,9 @@
       "check": "Backend running current code",
       "ok": true,
       "detail": {
-        "booted": "2026-12-03T16:20:06.542Z",
+        "booted": "2026-12-03T16:34:06.757Z",
         "changed_since_boot": [],
-        "checked": "2026-12-03T16:20:06.542Z",
+        "checked": "2026-12-03T16:34:06.757Z",
         "last_restart": null,
         "up_to_date": true
       }
@@ -22,7 +22,7 @@
       "check": "Core feeds collected in the last 30 min",
       "ok": true,
       "detail": {
-        "latest_check_at": "2026-12-03T16:01:53.213Z",
+        "latest_check_at": "2026-12-03T16:26:49.197Z",
         "healthy": 157,
         "feeds": 179
       }
@@ -31,7 +31,7 @@
       "check": "All 8 global feed shards ran in the last 20 min",
       "ok": false,
       "detail": {
-        "fresh_shards": 3,
+        "fresh_shards": 1,
         "of": 8,
         "expected": 8,
         "feeds": 15933
@@ -41,18 +41,18 @@
       "check": "At least 200 headlines collected in the last hour",
       "ok": true,
       "detail": {
-        "headlines_1h": 2201,
-        "headlines_24h": 219956,
-        "outlets_24h": 12861
+        "headlines_1h": 1662,
+        "headlines_24h": 217726,
+        "outlets_24h": 12817
       }
     },
     {
       "check": "Global Pulse 100 rebuilt in the last 60 min",
       "ok": true,
       "detail": {
-        "updated": "2026-12-03 16:05:32.745Z",
-        "events": 323,
-        "reports": 6177
+        "updated": "2026-12-03 16:25:32.652Z",
+        "events": 290,
+        "reports": 6149
       }
     },
     {
@@ -75,7 +75,7 @@
       "check": "Story Hub pictures job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-03T16:16:01.136Z",
+        "at": "2026-12-03T16:31:00.898Z",
         "filled_total": 66167
       }
     },
@@ -83,8 +83,8 @@
       "check": "Outlet names job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-03T16:16:11.851Z",
-        "sites_with_name": 12389
+        "at": "2026-12-03T16:26:06.411Z",
+        "sites_with_name": 12387
       }
     },
     {
