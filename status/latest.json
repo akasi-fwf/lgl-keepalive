@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-03T10:40:04.051924+00:00",
-  "ok": true,
+  "checked_at": "2026-12-03T10:54:08.628836+00:00",
+  "ok": false,
   "results": [
     {
       "check": "Website loads",
@@ -11,9 +11,9 @@
       "check": "Backend running current code",
       "ok": true,
       "detail": {
-        "booted": "2026-12-03T10:37:44.446Z",
+        "booted": "2026-12-03T10:53:41.153Z",
         "changed_since_boot": [],
-        "checked": "2026-12-03T10:37:44.446Z",
+        "checked": "2026-12-03T10:53:41.153Z",
         "last_restart": null,
         "up_to_date": true
       }
@@ -22,16 +22,16 @@
       "check": "Core feeds collected in the last 30 min",
       "ok": true,
       "detail": {
-        "latest_check_at": "2026-12-03T10:36:53.285Z",
-        "healthy": 155,
+        "latest_check_at": "2026-12-03T10:41:46.538Z",
+        "healthy": 156,
         "feeds": 179
       }
     },
     {
       "check": "All 8 global feed shards ran in the last 20 min",
-      "ok": true,
+      "ok": false,
       "detail": {
-        "fresh_shards": 8,
+        "fresh_shards": 4,
         "of": 8,
         "expected": 8,
         "feeds": 15933
@@ -42,17 +42,17 @@
       "ok": true,
       "detail": {
         "headlines_1h": 3583,
-        "headlines_24h": 214643,
-        "outlets_24h": 12974
+        "headlines_24h": 215728,
+        "outlets_24h": 12968
       }
     },
     {
       "check": "Global Pulse 100 rebuilt in the last 60 min",
       "ok": true,
       "detail": {
-        "updated": "2026-12-03 10:25:34.897Z",
-        "events": 299,
-        "reports": 6151
+        "updated": "2026-12-03 10:45:33.028Z",
+        "events": 310,
+        "reports": 6122
       }
     },
     {
@@ -67,7 +67,7 @@
       "check": "Feed discovery ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-03T10:40:03.839Z",
+        "at": "2026-12-03T10:45:02.891Z",
         "found": 10543
       }
     },
@@ -75,7 +75,7 @@
       "check": "Story Hub pictures job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-03T10:36:01.359Z",
+        "at": "2026-12-03T10:41:00.651Z",
         "filled_total": 65612
       }
     },
