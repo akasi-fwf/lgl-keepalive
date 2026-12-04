@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T09:51:28.946234+00:00",
+  "checked_at": "2026-12-04T10:05:34.530064+00:00",
   "ok": false,
   "results": [
     {
@@ -22,8 +22,8 @@
       "check": "Core feeds collected in the last 30 min",
       "ok": true,
       "detail": {
-        "latest_check_at": "2026-12-04T09:49:48.537Z",
-        "healthy": 64,
+        "latest_check_at": "2026-12-04T09:53:50.611Z",
+        "healthy": 42,
         "feeds": 179
       }
     },
@@ -31,7 +31,7 @@
       "check": "All 8 global feed shards ran in the last 20 min",
       "ok": true,
       "detail": {
-        "fresh_shards": 7,
+        "fresh_shards": 8,
         "of": 8,
         "expected": 8,
         "feeds": 15933
@@ -41,18 +41,18 @@
       "check": "At least 200 headlines collected in the last hour",
       "ok": true,
       "detail": {
-        "headlines_1h": 318,
-        "headlines_24h": 206374,
-        "outlets_24h": 12873
+        "headlines_1h": 259,
+        "headlines_24h": 203397,
+        "outlets_24h": 12815
       }
     },
     {
       "check": "Global Pulse 100 rebuilt in the last 60 min",
       "ok": true,
       "detail": {
-        "updated": "2026-12-04 09:36:09.462Z",
-        "events": 302,
-        "reports": 6117
+        "updated": "2026-12-04 10:02:46.193Z",
+        "events": 298,
+        "reports": 6046
       }
     },
     {
@@ -67,15 +67,15 @@
       "check": "Feed discovery ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-04T09:50:16.557Z",
-        "found": 10588
+        "at": "2026-12-04T10:01:11.757Z",
+        "found": 10589
       }
     },
     {
       "check": "Story Hub pictures job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-04T09:46:09.518Z",
+        "at": "2026-12-04T10:03:28.904Z",
         "filled_total": 67223
       }
     },
@@ -83,7 +83,7 @@
       "check": "Outlet names job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-04T09:47:28.813Z",
+        "at": "2026-12-04T09:59:32.691Z",
         "sites_with_name": 12453
       }
     },
