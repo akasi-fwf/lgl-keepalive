@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T09:03:52.704597+00:00",
+  "checked_at": "2026-12-04T09:23:09.238764+00:00",
   "ok": false,
   "results": [
     {
@@ -22,8 +22,8 @@
       "check": "Core feeds collected in the last 30 min",
       "ok": true,
       "detail": {
-        "latest_check_at": "2026-12-04T08:53:50.311Z",
-        "healthy": 127,
+        "latest_check_at": "2026-12-04T09:20:37.724Z",
+        "healthy": 47,
         "feeds": 179
       }
     },
@@ -41,18 +41,18 @@
       "check": "At least 200 headlines collected in the last hour",
       "ok": true,
       "detail": {
-        "headlines_1h": 489,
-        "headlines_24h": 213453,
-        "outlets_24h": 13004
+        "headlines_1h": 417,
+        "headlines_24h": 210649,
+        "outlets_24h": 12960
       }
     },
     {
       "check": "Global Pulse 100 rebuilt in the last 60 min",
       "ok": true,
       "detail": {
-        "updated": "2026-12-04 08:55:52.239Z",
-        "events": 307,
-        "reports": 6148
+        "updated": "2026-12-04 09:16:50.819Z",
+        "events": 310,
+        "reports": 6149
       }
     },
     {
@@ -60,31 +60,31 @@
       "ok": true,
       "detail": {
         "last_restart": null,
-        "state": "young"
+        "state": "ok"
       }
     },
     {
       "check": "Feed discovery ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-04T09:00:29.190Z",
-        "found": 10585
+        "at": "2026-12-04T09:20:25.594Z",
+        "found": 10586
       }
     },
     {
       "check": "Story Hub pictures job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-04T09:01:10.874Z",
-        "filled_total": 67222
+        "at": "2026-12-04T09:21:17.292Z",
+        "filled_total": 67223
       }
     },
     {
       "check": "Outlet names job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-04T08:46:45.373Z",
-        "sites_with_name": 12461
+        "at": "2026-12-04T09:17:59.872Z",
+        "sites_with_name": 12452
       }
     },
     {
