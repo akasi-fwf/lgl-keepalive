@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T16:27:32.615429+00:00",
+  "checked_at": "2026-12-04T16:41:33.743440+00:00",
   "ok": false,
   "results": [
     {
@@ -11,9 +11,9 @@
       "check": "Backend running current code",
       "ok": true,
       "detail": {
-        "booted": "2026-12-04T16:27:26.083Z",
+        "booted": "2026-12-04T16:41:04.180Z",
         "changed_since_boot": [],
-        "checked": "2026-12-04T16:27:26.083Z",
+        "checked": "2026-12-04T16:41:04.180Z",
         "last_restart": null,
         "up_to_date": true
       }
@@ -41,9 +41,9 @@
       "check": "At least 200 headlines collected in the last hour",
       "ok": true,
       "detail": {
-        "headlines_1h": 1014,
-        "headlines_24h": 190599,
-        "outlets_24h": 12558
+        "headlines_1h": 570,
+        "headlines_24h": 186706,
+        "outlets_24h": 12471
       }
     },
     {
@@ -73,7 +73,7 @@
     },
     {
       "check": "Story Hub pictures job ran in the last 30 min",
-      "ok": true,
+      "ok": false,
       "detail": {
         "at": "2026-12-04T16:06:00.818Z",
         "filled_total": 67584
@@ -81,7 +81,7 @@
     },
     {
       "check": "Outlet names job ran in the last 30 min",
-      "ok": true,
+      "ok": false,
       "detail": {
         "at": "2026-12-04T16:06:06.347Z",
         "sites_with_name": 12458
