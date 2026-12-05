@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T17:12:15.985223+00:00",
+  "checked_at": "2026-12-05T17:26:13.168757+00:00",
   "ok": true,
   "results": [
     {
@@ -11,9 +11,9 @@
       "check": "Backend running current code",
       "ok": true,
       "detail": {
-        "booted": "2026-12-05T16:54:21.457Z",
+        "booted": "2026-12-05T17:21:28.401Z",
         "changed_since_boot": [],
-        "checked": "2026-12-05T16:54:21.457Z",
+        "checked": "2026-12-05T17:21:28.401Z",
         "last_restart": null,
         "up_to_date": true
       }
@@ -41,18 +41,18 @@
       "check": "At least 200 headlines collected in the last hour",
       "ok": true,
       "detail": {
-        "headlines_1h": 2900,
-        "headlines_24h": 150485,
-        "outlets_24h": 11022
+        "headlines_1h": 2412,
+        "headlines_24h": 151610,
+        "outlets_24h": 11026
       }
     },
     {
       "check": "Global Pulse 100 rebuilt in the last 60 min",
       "ok": true,
       "detail": {
-        "updated": "2026-12-05 17:00:34.424Z",
-        "events": 326,
-        "reports": 6047
+        "updated": "2026-12-05 17:20:34.265Z",
+        "events": 313,
+        "reports": 6145
       }
     },
     {
@@ -67,15 +67,15 @@
       "check": "Feed discovery ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-05T17:10:06.121Z",
-        "found": 10697
+        "at": "2026-12-05T17:24:55.707Z",
+        "found": 10705
       }
     },
     {
       "check": "Story Hub pictures job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-05T17:11:08.286Z",
+        "at": "2026-12-05T17:16:00.886Z",
         "filled_total": 68807
       }
     },
@@ -83,8 +83,8 @@
       "check": "Outlet names job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-05T17:06:40.074Z",
-        "sites_with_name": 12522
+        "at": "2026-12-05T17:26:10.667Z",
+        "sites_with_name": 12525
       }
     },
     {
@@ -100,8 +100,8 @@
       "check": "Story Hubs built in the last 45 min",
       "ok": true,
       "detail": {
-        "ran": "2026-12-05T17:07:00.002Z",
-        "created": 4
+        "ran": "2026-12-05T17:22:00.001Z",
+        "created": 68
       }
     },
     {
