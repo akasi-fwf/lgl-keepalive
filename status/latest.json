@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-05T13:11:56.917927+00:00",
-  "ok": false,
+  "checked_at": "2026-12-05T13:26:02.254851+00:00",
+  "ok": true,
   "results": [
     {
       "check": "Website loads",
@@ -22,8 +22,8 @@
       "check": "Core feeds collected in the last 30 min",
       "ok": true,
       "detail": {
-        "latest_check_at": "2026-12-05T13:07:06.689Z",
-        "healthy": 157,
+        "latest_check_at": "2026-12-05T13:23:27.275Z",
+        "healthy": 155,
         "feeds": 179
       }
     },
@@ -41,9 +41,9 @@
       "check": "At least 200 headlines collected in the last hour",
       "ok": true,
       "detail": {
-        "headlines_1h": 1275,
-        "headlines_24h": 153746,
-        "outlets_24h": 11804
+        "headlines_1h": 1004,
+        "headlines_24h": 153042,
+        "outlets_24h": 11748
       }
     },
     {
@@ -60,22 +60,22 @@
       "ok": true,
       "detail": {
         "last_restart": null,
-        "state": "young"
+        "state": "ok"
       }
     },
     {
       "check": "Feed discovery ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-05T13:10:16.743Z",
-        "found": 10667
+        "at": "2026-12-05T13:25:03.102Z",
+        "found": 10668
       }
     },
     {
       "check": "Story Hub pictures job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-05T13:11:02.656Z",
+        "at": "2026-12-05T13:21:03.205Z",
         "filled_total": 68634
       }
     },
@@ -83,8 +83,8 @@
       "check": "Outlet names job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-05T13:06:45.821Z",
-        "sites_with_name": 12506
+        "at": "2026-12-05T13:17:03.452Z",
+        "sites_with_name": 12507
       }
     },
     {
@@ -98,10 +98,10 @@
     },
     {
       "check": "Story Hubs built in the last 45 min",
-      "ok": false,
+      "ok": true,
       "detail": {
-        "ran": "2026-12-05T12:22:00.002Z",
-        "created": 30
+        "ran": "2026-12-05T13:22:00.001Z",
+        "created": 1
       }
     },
     {
