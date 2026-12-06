@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T20:59:17.390355+00:00",
+  "checked_at": "2026-12-06T21:00:19.363650+00:00",
   "ok": true,
   "results": [
     {
@@ -67,7 +67,7 @@
       "check": "Feed discovery ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-06T20:55:01.699Z",
+        "at": "2026-12-06T21:00:03.559Z",
         "found": 10787
       }
     },
