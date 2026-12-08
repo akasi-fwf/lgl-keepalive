@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T15:25:08.525783+00:00",
+  "checked_at": "2026-12-08T15:39:19.983817+00:00",
   "ok": false,
   "results": [
     {
@@ -11,9 +11,9 @@
       "check": "Backend running current code",
       "ok": true,
       "detail": {
-        "booted": "2026-12-08T15:24:31.647Z",
+        "booted": "2026-12-08T15:37:04.949Z",
         "changed_since_boot": [],
-        "checked": "2026-12-08T15:24:31.647Z",
+        "checked": "2026-12-08T15:37:04.949Z",
         "last_restart": null,
         "up_to_date": true
       }
@@ -31,7 +31,7 @@
       "check": "All 8 global feed shards ran in the last 20 min",
       "ok": false,
       "detail": {
-        "fresh_shards": 4,
+        "fresh_shards": 0,
         "of": 8,
         "expected": 8,
         "feeds": 15933
@@ -50,9 +50,9 @@
       "check": "Global Pulse 100 rebuilt in the last 60 min",
       "ok": true,
       "detail": {
-        "updated": "2026-12-08 15:05:32.975Z",
-        "events": 334,
-        "reports": 6181
+        "updated": "2026-12-08 15:25:33.998Z",
+        "events": 330,
+        "reports": 6175
       }
     },
     {
@@ -98,7 +98,7 @@
     },
     {
       "check": "Story Hubs built in the last 45 min",
-      "ok": true,
+      "ok": false,
       "detail": {
         "ran": "2026-12-08T14:52:00.001Z",
         "created": 80
