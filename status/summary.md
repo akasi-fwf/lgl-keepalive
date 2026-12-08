@@ -1,12 +1,12 @@
-Checked 2026-12-08 15:53 UTC
+Checked 2026-12-08 16:07 UTC
 
 | Check | Result | Detail |
 |---|---|---|
 | Website loads | ✅ | `"HTTP 200"` |
-| Backend running current code | ✅ | `{"booted": "2026-12-08T15:53:20.161Z", "changed_since_boot": [], "checked": "2026-12-08T15:53:20.161Z", "last_restart": null, "up_to_date": true}` |
+| Backend running current code | ✅ | `{"booted": "2026-12-08T16:07:17.832Z", "changed_since_boot": [], "checked": "2026-12-08T16:07:17.832Z", "last_restart": null, "up_to_date": true}` |
 | Core feeds collected in the last 30 min | ✅ | `{"latest_check_at": "2026-12-08T15:51:38.067Z", "healthy": 157, "feeds": 179}` |
-| All 8 global feed shards ran in the last 20 min | ❌ | `{"fresh_shards": 2, "of": 8, "expected": 8, "feeds": 15933}` |
-| At least 200 headlines collected in the last hour | ✅ | `{"headlines_1h": 1772, "headlines_24h": 256474, "outlets_24h": 12930}` |
+| All 8 global feed shards ran in the last 20 min | ❌ | `{"fresh_shards": 0, "of": 8, "expected": 8, "feeds": 15933}` |
+| At least 200 headlines collected in the last hour | ✅ | `{"headlines_1h": 816, "headlines_24h": 249465, "outlets_24h": 12819}` |
 | Global Pulse 100 rebuilt in the last 60 min | ✅ | `{"updated": "2026-12-08 15:50:32.252Z", "events": 323, "reports": 6190}` |
 | Ingest watchdog reports healthy | ✅ | `{"last_restart": null, "state": "young"}` |
 | Feed discovery ran in the last 30 min | ✅ | `{"at": "2026-12-08T15:40:01.262Z", "found": 10870}` |

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T15:53:24.588167+00:00",
+  "checked_at": "2026-12-08T16:07:46.619826+00:00",
   "ok": false,
   "results": [
     {
@@ -11,9 +11,9 @@
       "check": "Backend running current code",
       "ok": true,
       "detail": {
-        "booted": "2026-12-08T15:53:20.161Z",
+        "booted": "2026-12-08T16:07:17.832Z",
         "changed_since_boot": [],
-        "checked": "2026-12-08T15:53:20.161Z",
+        "checked": "2026-12-08T16:07:17.832Z",
         "last_restart": null,
         "up_to_date": true
       }
@@ -31,7 +31,7 @@
       "check": "All 8 global feed shards ran in the last 20 min",
       "ok": false,
       "detail": {
-        "fresh_shards": 2,
+        "fresh_shards": 0,
         "of": 8,
         "expected": 8,
         "feeds": 15933
@@ -41,9 +41,9 @@
       "check": "At least 200 headlines collected in the last hour",
       "ok": true,
       "detail": {
-        "headlines_1h": 1772,
-        "headlines_24h": 256474,
-        "outlets_24h": 12930
+        "headlines_1h": 816,
+        "headlines_24h": 249465,
+        "outlets_24h": 12819
       }
     },
     {
