@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T10:46:12.254438+00:00",
+  "checked_at": "2026-12-09T11:00:27.870035+00:00",
   "ok": true,
   "results": [
     {
@@ -11,9 +11,9 @@
       "check": "Backend running current code",
       "ok": true,
       "detail": {
-        "booted": "2026-12-09T10:41:38.822Z",
+        "booted": "2026-12-09T11:00:15.302Z",
         "changed_since_boot": [],
-        "checked": "2026-12-09T10:41:38.822Z",
+        "checked": "2026-12-09T11:00:15.302Z",
         "last_restart": null,
         "up_to_date": true
       }
@@ -22,8 +22,8 @@
       "check": "Core feeds collected in the last 30 min",
       "ok": true,
       "detail": {
-        "latest_check_at": "2026-12-09T10:36:42.893Z",
-        "healthy": 155,
+        "latest_check_at": "2026-12-09T10:56:46.371Z",
+        "healthy": 156,
         "feeds": 179
       }
     },
@@ -41,18 +41,18 @@
       "check": "At least 200 headlines collected in the last hour",
       "ok": true,
       "detail": {
-        "headlines_1h": 5529,
-        "headlines_24h": 258841,
-        "outlets_24h": 13063
+        "headlines_1h": 6194,
+        "headlines_24h": 259946,
+        "outlets_24h": 13083
       }
     },
     {
       "check": "Global Pulse 100 rebuilt in the last 60 min",
       "ok": true,
       "detail": {
-        "updated": "2026-12-09 10:30:33.450Z",
-        "events": 298,
-        "reports": 6006
+        "updated": "2026-12-09 10:50:37.126Z",
+        "events": 342,
+        "reports": 6147
       }
     },
     {
@@ -67,7 +67,7 @@
       "check": "Feed discovery ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-09T10:44:44.225Z",
+        "at": "2026-12-09T11:00:04.755Z",
         "found": 10884
       }
     },
@@ -75,16 +75,16 @@
       "check": "Story Hub pictures job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-09T10:46:03.035Z",
-        "filled_total": 80464
+        "at": "2026-12-09T10:56:29.757Z",
+        "filled_total": 80516
       }
     },
     {
       "check": "Outlet names job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-09T10:46:09.991Z",
-        "sites_with_name": 12566
+        "at": "2026-12-09T10:56:20.958Z",
+        "sites_with_name": 12577
       }
     },
     {
@@ -100,8 +100,8 @@
       "check": "Story Hubs built in the last 45 min",
       "ok": true,
       "detail": {
-        "ran": "2026-12-09T10:37:00.002Z",
-        "created": 13
+        "ran": "2026-12-09T10:52:00.001Z",
+        "created": 52
       }
     },
     {
