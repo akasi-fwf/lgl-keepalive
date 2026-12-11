@@ -1,4 +1,4 @@
-Checked 2026-12-11 20:34 UTC
+Checked 2026-12-11 20:35 UTC
 
 | Check | Result | Detail |
 |---|---|---|
@@ -9,7 +9,7 @@ Checked 2026-12-11 20:34 UTC
 | At least 200 headlines collected in the last hour | ✅ | `{"headlines_1h": 642, "headlines_24h": 255351, "outlets_24h": 12997}` |
 | Global Pulse 100 rebuilt in the last 60 min | ✅ | `{"updated": "2026-12-11 20:25:52.003Z", "events": 294, "reports": 6158}` |
 | Ingest watchdog reports healthy | ✅ | `{"last_restart": null, "state": "young"}` |
-| Feed discovery ran in the last 30 min | ✅ | `{"at": "2026-12-11T20:30:06.955Z", "found": 10938}` |
+| Feed discovery ran in the last 30 min | ✅ | `{"at": "2026-12-11T20:35:02.035Z", "found": 10938}` |
 | Story Hub pictures job ran in the last 30 min | ✅ | `{"at": "2026-12-11T20:26:05.323Z", "filled_total": 84970}` |
 | Outlet names job ran in the last 30 min | ✅ | `{"at": "2026-12-11T20:26:44.814Z", "sites_with_name": 12524}` |
 | Sitemaps are served | ✅ | `{"site": 200, "places_and_stories": 200, "urls": 6506}` |
