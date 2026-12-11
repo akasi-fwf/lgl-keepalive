@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T03:59:44.217249+00:00",
+  "checked_at": "2026-12-11T04:04:42.636387+00:00",
   "ok": false,
   "results": [
     {
@@ -22,8 +22,8 @@
       "check": "Core feeds collected in the last 30 min",
       "ok": true,
       "detail": {
-        "latest_check_at": "2026-12-11T03:56:37.306Z",
-        "healthy": 157,
+        "latest_check_at": "2026-12-11T04:01:46.022Z",
+        "healthy": 156,
         "feeds": 179
       }
     },
@@ -41,9 +41,9 @@
       "check": "At least 200 headlines collected in the last hour",
       "ok": true,
       "detail": {
-        "headlines_1h": 2623,
-        "headlines_24h": 283004,
-        "outlets_24h": 13423
+        "headlines_1h": 2269,
+        "headlines_24h": 282347,
+        "outlets_24h": 13404
       }
     },
     {
@@ -67,7 +67,7 @@
       "check": "Feed discovery ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-11T03:50:03.861Z",
+        "at": "2026-12-11T03:59:56.750Z",
         "found": 10921
       }
     },
@@ -75,7 +75,7 @@
       "check": "Story Hub pictures job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-11T03:56:05.603Z",
+        "at": "2026-12-11T04:01:00.946Z",
         "filled_total": 84018
       }
     },
