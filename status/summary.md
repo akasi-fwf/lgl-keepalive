@@ -1,9 +1,9 @@
-Checked 2026-12-12 10:44 UTC
+Checked 2026-12-12 10:45 UTC
 
 | Check | Result | Detail |
 |---|---|---|
 | Website loads | ✅ | `"HTTP 200"` |
-| Backend running current code | ✅ | `{"booted": "2026-12-12T10:23:57.524Z", "changed_since_boot": [], "checked": "2026-12-12T10:23:57.524Z", "last_restart": null, "up_to_date": true}` |
+| Backend running current code | ✅ | `{"booted": "2026-12-12T10:44:17.376Z", "changed_since_boot": [], "checked": "2026-12-12T10:44:17.376Z", "last_restart": null, "up_to_date": true}` |
 | Core feeds collected in the last 30 min | ✅ | `{"latest_check_at": "2026-12-12T10:43:08.652Z", "healthy": 156, "feeds": 179}` |
 | All 8 global feed shards ran in the last 20 min | ✅ | `{"fresh_shards": 8, "of": 8, "expected": 8, "feeds": 15933}` |
 | At least 200 headlines collected in the last hour | ✅ | `{"headlines_1h": 2737, "headlines_24h": 225456, "outlets_24h": 12467}` |
