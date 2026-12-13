@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T02:04:53.614338+00:00",
+  "checked_at": "2026-12-13T02:22:08.211715+00:00",
   "ok": true,
   "results": [
     {
@@ -22,7 +22,7 @@
       "check": "Core feeds collected in the last 30 min",
       "ok": true,
       "detail": {
-        "latest_check_at": "2026-12-13T01:57:50.911Z",
+        "latest_check_at": "2026-12-13T02:17:02.024Z",
         "healthy": 156,
         "feeds": 179
       }
@@ -41,18 +41,18 @@
       "check": "At least 200 headlines collected in the last hour",
       "ok": true,
       "detail": {
-        "headlines_1h": 1027,
-        "headlines_24h": 182402,
-        "outlets_24h": 10047
+        "headlines_1h": 1123,
+        "headlines_24h": 182459,
+        "outlets_24h": 10043
       }
     },
     {
       "check": "Global Pulse 100 rebuilt in the last 60 min",
       "ok": true,
       "detail": {
-        "updated": "2026-12-13 01:51:03.865Z",
-        "events": 338,
-        "reports": 6104
+        "updated": "2026-12-13 02:10:45.503Z",
+        "events": 354,
+        "reports": 6106
       }
     },
     {
@@ -67,7 +67,7 @@
       "check": "Feed discovery ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-13T02:04:44.787Z",
+        "at": "2026-12-13T02:19:52.298Z",
         "found": 10970
       }
     },
@@ -75,16 +75,16 @@
       "check": "Story Hub pictures job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-13T02:01:02.173Z",
-        "filled_total": 86171
+        "at": "2026-12-13T02:21:03.335Z",
+        "filled_total": 86187
       }
     },
     {
       "check": "Outlet names job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-13T01:56:40.193Z",
-        "sites_with_name": 12548
+        "at": "2026-12-13T02:16:27.930Z",
+        "sites_with_name": 12549
       }
     },
     {
@@ -100,8 +100,8 @@
       "check": "Story Hubs built in the last 45 min",
       "ok": true,
       "detail": {
-        "ran": "2026-12-13T01:52:00.025Z",
-        "created": 14
+        "ran": "2026-12-13T02:07:00.001Z",
+        "created": 16
       }
     },
     {
