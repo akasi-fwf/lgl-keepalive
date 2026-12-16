@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T19:40:38.147941+00:00",
+  "checked_at": "2026-12-16T19:43:39.866836+00:00",
   "ok": true,
   "results": [
     {
@@ -41,9 +41,9 @@
       "check": "At least 200 headlines collected in the last hour",
       "ok": true,
       "detail": {
-        "headlines_1h": 1801,
-        "headlines_24h": 233854,
-        "outlets_24h": 13133
+        "headlines_1h": 1845,
+        "headlines_24h": 234136,
+        "outlets_24h": 13138
       }
     },
     {
@@ -75,7 +75,7 @@
       "check": "Story Hub pictures job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-16T19:36:03.638Z",
+        "at": "2026-12-16T19:41:00.688Z",
         "filled_total": 89399
       }
     },
