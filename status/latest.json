@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T07:12:51.404958+00:00",
+  "checked_at": "2026-12-17T07:16:01.909442+00:00",
   "ok": true,
   "results": [
     {
@@ -41,9 +41,9 @@
       "check": "At least 200 headlines collected in the last hour",
       "ok": true,
       "detail": {
-        "headlines_1h": 1946,
-        "headlines_24h": 234920,
-        "outlets_24h": 13174
+        "headlines_1h": 2245,
+        "headlines_24h": 235429,
+        "outlets_24h": 13182
       }
     },
     {
@@ -67,7 +67,7 @@
       "check": "Feed discovery ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-17T07:05:01.791Z",
+        "at": "2026-12-17T07:15:04.560Z",
         "found": 11060
       }
     },
@@ -75,7 +75,7 @@
       "check": "Story Hub pictures job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-17T07:11:01.671Z",
+        "at": "2026-12-17T07:16:03.062Z",
         "filled_total": 89688
       }
     },
