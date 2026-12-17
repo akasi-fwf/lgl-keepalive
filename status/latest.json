@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T23:34:22.470026+00:00",
+  "checked_at": "2026-12-17T23:48:35.044146+00:00",
   "ok": true,
   "results": [
     {
@@ -11,9 +11,9 @@
       "check": "Backend running current code",
       "ok": true,
       "detail": {
-        "booted": "2026-12-17T23:23:30.147Z",
+        "booted": "2026-12-17T23:42:29.944Z",
         "changed_since_boot": [],
-        "checked": "2026-12-17T23:23:30.147Z",
+        "checked": "2026-12-17T23:42:29.944Z",
         "last_restart": null,
         "up_to_date": true
       }
@@ -22,8 +22,8 @@
       "check": "Core feeds collected in the last 30 min",
       "ok": true,
       "detail": {
-        "latest_check_at": "2026-12-17T23:32:42.481Z",
-        "healthy": 157,
+        "latest_check_at": "2026-12-17T23:47:34.689Z",
+        "healthy": 156,
         "feeds": 179
       }
     },
@@ -41,8 +41,8 @@
       "check": "At least 200 headlines collected in the last hour",
       "ok": true,
       "detail": {
-        "headlines_1h": 1577,
-        "headlines_24h": 237931,
+        "headlines_1h": 1424,
+        "headlines_24h": 238130,
         "outlets_24h": 13221
       }
     },
@@ -67,7 +67,7 @@
       "check": "Feed discovery ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-17T23:30:01.056Z",
+        "at": "2026-12-17T23:45:01.786Z",
         "found": 11106
       }
     },
@@ -75,16 +75,16 @@
       "check": "Story Hub pictures job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-17T23:31:02.940Z",
-        "filled_total": 90316
+        "at": "2026-12-17T23:46:03.026Z",
+        "filled_total": 90317
       }
     },
     {
       "check": "Outlet names job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-17T23:26:12.004Z",
-        "sites_with_name": 12493
+        "at": "2026-12-17T23:46:18.443Z",
+        "sites_with_name": 12490
       }
     },
     {
@@ -100,8 +100,8 @@
       "check": "Story Hubs built in the last 45 min",
       "ok": true,
       "detail": {
-        "ran": "2026-12-17T23:07:00.088Z",
-        "created": 13
+        "ran": "2026-12-17T23:37:00.015Z",
+        "created": 1
       }
     },
     {
