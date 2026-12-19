@@ -1,17 +1,17 @@
-Checked 2026-12-19 09:47 UTC
+Checked 2026-12-19 10:02 UTC
 
 | Check | Result | Detail |
 |---|---|---|
 | Website loads | ✅ | `"HTTP 200"` |
-| Backend running current code | ✅ | `{"booted": "2026-12-19T09:33:17.578Z", "changed_since_boot": [], "checked": "2026-12-19T09:33:17.578Z", "last_restart": null, "up_to_date": true}` |
-| Core feeds collected in the last 30 min | ✅ | `{"latest_check_at": "2026-12-19T09:43:12.705Z", "healthy": 153, "feeds": 179}` |
+| Backend running current code | ✅ | `{"booted": "2026-12-19T09:50:52.248Z", "changed_since_boot": [], "checked": "2026-12-19T09:50:52.248Z", "last_restart": null, "up_to_date": true}` |
+| Core feeds collected in the last 30 min | ✅ | `{"latest_check_at": "2026-12-19T09:58:22.790Z", "healthy": 155, "feeds": 179}` |
 | All 8 global feed shards ran in the last 20 min | ✅ | `{"fresh_shards": 8, "of": 8, "expected": 8, "feeds": 15933}` |
-| At least 200 headlines collected in the last hour | ✅ | `{"headlines_1h": 1488, "headlines_24h": 196614, "outlets_24h": 12352}` |
-| Global Pulse 100 rebuilt in the last 60 min | ✅ | `{"updated": "2026-12-19 09:36:20.013Z", "events": 226, "reports": 6016}` |
+| At least 200 headlines collected in the last hour | ✅ | `{"headlines_1h": 1569, "headlines_24h": 195348, "outlets_24h": 12327}` |
+| Global Pulse 100 rebuilt in the last 60 min | ✅ | `{"updated": "2026-12-19 10:01:44.153Z", "events": 209, "reports": 6086}` |
 | Ingest watchdog reports healthy | ✅ | `{"last_restart": null, "state": "young"}` |
-| Feed discovery ran in the last 30 min | ✅ | `{"at": "2026-12-19T09:45:02.326Z", "found": 11161}` |
-| Story Hub pictures job ran in the last 30 min | ✅ | `{"at": "2026-12-19T09:46:05.479Z", "filled_total": 91149}` |
-| Outlet names job ran in the last 30 min | ✅ | `{"at": "2026-12-19T09:47:08.410Z", "sites_with_name": 12499}` |
+| Feed discovery ran in the last 30 min | ✅ | `{"at": "2026-12-19T10:00:02.977Z", "found": 11161}` |
+| Story Hub pictures job ran in the last 30 min | ✅ | `{"at": "2026-12-19T10:01:08.600Z", "filled_total": 91161}` |
+| Outlet names job ran in the last 30 min | ✅ | `{"at": "2026-12-19T09:56:42.570Z", "sites_with_name": 12501}` |
 | Sitemaps are served | ✅ | `{"site": 200, "places_and_stories": 200, "urls": 6506}` |
-| Story Hubs built in the last 45 min | ✅ | `{"ran": "2026-12-19T09:37:00.005Z", "created": 3}` |
+| Story Hubs built in the last 45 min | ✅ | `{"ran": "2026-12-19T09:52:00.010Z", "created": 12}` |
 | Live wire has at least 100 stories | ✅ | `{"items": 300}` |
