@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T09:33:43.989745+00:00",
+  "checked_at": "2026-12-19T09:47:48.964462+00:00",
   "ok": true,
   "results": [
     {
@@ -22,8 +22,8 @@
       "check": "Core feeds collected in the last 30 min",
       "ok": true,
       "detail": {
-        "latest_check_at": "2026-12-19T09:28:52.537Z",
-        "healthy": 155,
+        "latest_check_at": "2026-12-19T09:43:12.705Z",
+        "healthy": 153,
         "feeds": 179
       }
     },
@@ -41,18 +41,18 @@
       "check": "At least 200 headlines collected in the last hour",
       "ok": true,
       "detail": {
-        "headlines_1h": 1573,
-        "headlines_24h": 198391,
-        "outlets_24h": 12417
+        "headlines_1h": 1488,
+        "headlines_24h": 196614,
+        "outlets_24h": 12352
       }
     },
     {
       "check": "Global Pulse 100 rebuilt in the last 60 min",
       "ok": true,
       "detail": {
-        "updated": "2026-12-19 09:11:28.960Z",
-        "events": 236,
-        "reports": 6123
+        "updated": "2026-12-19 09:36:20.013Z",
+        "events": 226,
+        "reports": 6016
       }
     },
     {
@@ -67,7 +67,7 @@
       "check": "Feed discovery ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-19T09:30:02.832Z",
+        "at": "2026-12-19T09:45:02.326Z",
         "found": 11161
       }
     },
@@ -75,16 +75,16 @@
       "check": "Story Hub pictures job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-19T09:31:05.397Z",
-        "filled_total": 91146
+        "at": "2026-12-19T09:46:05.479Z",
+        "filled_total": 91149
       }
     },
     {
       "check": "Outlet names job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-19T09:27:20.330Z",
-        "sites_with_name": 12493
+        "at": "2026-12-19T09:47:08.410Z",
+        "sites_with_name": 12499
       }
     },
     {
@@ -100,8 +100,8 @@
       "check": "Story Hubs built in the last 45 min",
       "ok": true,
       "detail": {
-        "ran": "2026-12-19T09:22:00.058Z",
-        "created": 7
+        "ran": "2026-12-19T09:37:00.005Z",
+        "created": 3
       }
     },
     {
