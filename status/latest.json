@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T03:32:27.107199+00:00",
+  "checked_at": "2026-12-20T03:46:33.105066+00:00",
   "ok": true,
   "results": [
     {
@@ -22,8 +22,8 @@
       "check": "Core feeds collected in the last 30 min",
       "ok": true,
       "detail": {
-        "latest_check_at": "2026-12-20T03:27:18.190Z",
-        "healthy": 152,
+        "latest_check_at": "2026-12-20T03:42:55.193Z",
+        "healthy": 154,
         "feeds": 179
       }
     },
@@ -41,9 +41,9 @@
       "check": "At least 200 headlines collected in the last hour",
       "ok": true,
       "detail": {
-        "headlines_1h": 1146,
-        "headlines_24h": 163680,
-        "outlets_24h": 9930
+        "headlines_1h": 1314,
+        "headlines_24h": 163907,
+        "outlets_24h": 9941
       }
     },
     {
@@ -67,7 +67,7 @@
       "check": "Feed discovery ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-20T03:30:00.670Z",
+        "at": "2026-12-20T03:45:02.080Z",
         "found": 11170
       }
     },
@@ -75,16 +75,16 @@
       "check": "Story Hub pictures job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-20T03:31:00.642Z",
-        "filled_total": 91755
+        "at": "2026-12-20T03:46:02.184Z",
+        "filled_total": 91760
       }
     },
     {
       "check": "Outlet names job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-20T03:26:35.950Z",
-        "sites_with_name": 12439
+        "at": "2026-12-20T03:36:29.149Z",
+        "sites_with_name": 12441
       }
     },
     {
@@ -100,8 +100,8 @@
       "check": "Story Hubs built in the last 45 min",
       "ok": true,
       "detail": {
-        "ran": "2026-12-20T03:22:00.070Z",
-        "created": 36
+        "ran": "2026-12-20T03:37:00.037Z",
+        "created": 5
       }
     },
     {
