@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-20T19:54:16.840986+00:00",
-  "ok": true,
+  "checked_at": "2026-12-20T20:08:31.905494+00:00",
+  "ok": false,
   "results": [
     {
       "check": "Website loads",
@@ -9,20 +9,14 @@
     },
     {
       "check": "Backend running current code",
-      "ok": true,
-      "detail": {
-        "booted": "2026-12-20T19:37:48.305Z",
-        "changed_since_boot": [],
-        "checked": "2026-12-20T19:37:48.305Z",
-        "last_restart": null,
-        "up_to_date": true
-      }
+      "ok": false,
+      "detail": "HTTP Error 502: Bad Gateway"
     },
     {
       "check": "Core feeds collected in the last 30 min",
       "ok": true,
       "detail": {
-        "latest_check_at": "2026-12-20T19:53:09.516Z",
+        "latest_check_at": "2026-12-20T20:02:26.935Z",
         "healthy": 151,
         "feeds": 179
       }
@@ -41,8 +35,8 @@
       "check": "At least 200 headlines collected in the last hour",
       "ok": true,
       "detail": {
-        "headlines_1h": 1966,
-        "headlines_24h": 158143,
+        "headlines_1h": 1591,
+        "headlines_24h": 157769,
         "outlets_24h": 9453
       }
     },
@@ -67,24 +61,24 @@
       "check": "Feed discovery ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-20T19:50:03.305Z",
-        "found": 11186
+        "at": "2026-12-20T20:00:04.436Z",
+        "found": 11187
       }
     },
     {
       "check": "Story Hub pictures job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-20T19:51:00.990Z",
-        "filled_total": 92704
+        "at": "2026-12-20T20:06:00.751Z",
+        "filled_total": 92718
       }
     },
     {
       "check": "Outlet names job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-20T19:46:40.163Z",
-        "sites_with_name": 12451
+        "at": "2026-12-20T20:06:07.465Z",
+        "sites_with_name": 12438
       }
     },
     {
