@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T21:05:34.243102+00:00",
+  "checked_at": "2026-12-20T21:34:33.245782+00:00",
   "ok": false,
   "results": [
     {
@@ -9,16 +9,22 @@
     },
     {
       "check": "Backend running current code",
-      "ok": false,
-      "detail": "HTTP Error 502: Bad Gateway"
+      "ok": true,
+      "detail": {
+        "booted": "2026-12-20T21:34:43.653Z",
+        "changed_since_boot": [],
+        "checked": "2026-12-20T21:34:43.653Z",
+        "last_restart": null,
+        "up_to_date": true
+      }
     },
     {
       "check": "Core feeds collected in the last 30 min",
       "ok": false,
       "detail": {
-        "latest_check_at": null,
-        "healthy": null,
-        "feeds": null
+        "latest_check_at": "2026-12-20T20:02:26.935Z",
+        "healthy": 0,
+        "feeds": 179
       }
     },
     {
@@ -26,80 +32,83 @@
       "ok": false,
       "detail": {
         "fresh_shards": 0,
-        "of": 0,
+        "of": 8,
         "expected": 8,
-        "feeds": null
+        "feeds": 15933
       }
     },
     {
       "check": "At least 200 headlines collected in the last hour",
       "ok": false,
       "detail": {
-        "headlines_1h": 0,
-        "headlines_24h": null,
-        "outlets_24h": null
+        "headlines_1h": 4,
+        "headlines_24h": 148629,
+        "outlets_24h": 9305
       }
     },
     {
       "check": "Global Pulse 100 rebuilt in the last 60 min",
       "ok": false,
       "detail": {
-        "updated": null,
-        "events": null,
-        "reports": null
+        "updated": "2026-12-20 19:51:14.235Z",
+        "events": 371,
+        "reports": 6137
       }
     },
     {
       "check": "Ingest watchdog reports healthy",
-      "ok": false,
-      "detail": "HTTP Error 502: Bad Gateway"
+      "ok": true,
+      "detail": {
+        "last_restart": null,
+        "state": "young"
+      }
     },
     {
       "check": "Feed discovery ran in the last 30 min",
       "ok": false,
       "detail": {
-        "at": null,
-        "found": null
+        "at": "2026-12-20T20:00:04.436Z",
+        "found": 11187
       }
     },
     {
       "check": "Story Hub pictures job ran in the last 30 min",
       "ok": false,
       "detail": {
-        "at": null,
-        "filled_total": null
+        "at": "2026-12-20T20:11:00.469Z",
+        "filled_total": 92718
       }
     },
     {
       "check": "Outlet names job ran in the last 30 min",
       "ok": false,
       "detail": {
-        "at": null,
-        "sites_with_name": null
+        "at": "2026-12-20T20:06:07.465Z",
+        "sites_with_name": 12438
       }
     },
     {
       "check": "Sitemaps are served",
-      "ok": false,
+      "ok": true,
       "detail": {
         "site": 200,
-        "places_and_stories": 0,
-        "urls": 0
+        "places_and_stories": 200,
+        "urls": 6506
       }
     },
     {
       "check": "Story Hubs built in the last 45 min",
       "ok": false,
       "detail": {
-        "ran": null,
-        "created": null
+        "ran": "2026-12-20T19:52:00.026Z",
+        "created": 15
       }
     },
     {
       "check": "Live wire has at least 100 stories",
-      "ok": false,
+      "ok": true,
       "detail": {
-        "items": 0
+        "items": 300
       }
     }
   ]
