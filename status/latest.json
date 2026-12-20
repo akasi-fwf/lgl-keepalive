@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T01:53:09.973830+00:00",
+  "checked_at": "2026-12-20T01:56:18.144043+00:00",
   "ok": true,
   "results": [
     {
@@ -41,9 +41,9 @@
       "check": "At least 200 headlines collected in the last hour",
       "ok": true,
       "detail": {
-        "headlines_1h": 577,
-        "headlines_24h": 163865,
-        "outlets_24h": 9984
+        "headlines_1h": 549,
+        "headlines_24h": 163780,
+        "outlets_24h": 9980
       }
     },
     {
@@ -67,7 +67,7 @@
       "check": "Feed discovery ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-20T01:50:01.789Z",
+        "at": "2026-12-20T01:55:06.120Z",
         "found": 11170
       }
     },
@@ -100,8 +100,8 @@
       "check": "Story Hubs built in the last 45 min",
       "ok": true,
       "detail": {
-        "ran": "2026-12-20T01:37:00.009Z",
-        "created": 2
+        "ran": "2026-12-20T01:52:00.065Z",
+        "created": 6
       }
     },
     {
