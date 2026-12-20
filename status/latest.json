@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T22:17:02.989127+00:00",
+  "checked_at": "2026-12-20T22:31:47.716943+00:00",
   "ok": false,
   "results": [
     {
@@ -11,9 +11,9 @@
       "check": "Backend running current code",
       "ok": true,
       "detail": {
-        "booted": "2026-12-20T22:17:03.510Z",
+        "booted": "2026-12-20T22:31:37.194Z",
         "changed_since_boot": [],
-        "checked": "2026-12-20T22:17:03.510Z",
+        "checked": "2026-12-20T22:31:37.194Z",
         "last_restart": null,
         "up_to_date": true
       }
