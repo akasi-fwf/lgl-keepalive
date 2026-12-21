@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T02:21:10.369929+00:00",
+  "checked_at": "2026-12-21T02:35:33.134363+00:00",
   "ok": false,
   "results": [
     {
@@ -11,9 +11,9 @@
       "check": "Backend running current code",
       "ok": true,
       "detail": {
-        "booted": "2026-12-21T02:21:01.446Z",
+        "booted": "2026-12-21T02:35:24.901Z",
         "changed_since_boot": [],
-        "checked": "2026-12-21T02:21:01.446Z",
+        "checked": "2026-12-21T02:35:24.901Z",
         "last_restart": null,
         "up_to_date": true
       }
@@ -41,9 +41,9 @@
       "check": "At least 200 headlines collected in the last hour",
       "ok": false,
       "detail": {
-        "headlines_1h": 134,
-        "headlines_24h": 133620,
-        "outlets_24h": 8965
+        "headlines_1h": 98,
+        "headlines_24h": 132685,
+        "outlets_24h": 8939
       }
     },
     {
