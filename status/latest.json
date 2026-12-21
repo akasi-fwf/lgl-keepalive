@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T03:32:30.921185+00:00",
+  "checked_at": "2026-12-21T03:46:35.501573+00:00",
   "ok": false,
   "results": [
     {
@@ -11,9 +11,9 @@
       "check": "Backend running current code",
       "ok": true,
       "detail": {
-        "booted": "2026-12-21T03:32:21.330Z",
+        "booted": "2026-12-21T03:46:25.534Z",
         "changed_since_boot": [],
-        "checked": "2026-12-21T03:32:21.330Z",
+        "checked": "2026-12-21T03:46:25.534Z",
         "last_restart": null,
         "up_to_date": true
       }
@@ -75,13 +75,13 @@
       "check": "Story Hub pictures job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-21T03:16:00.771Z",
+        "at": "2026-12-21T03:41:00.697Z",
         "filled_total": 92937
       }
     },
     {
       "check": "Outlet names job ran in the last 30 min",
-      "ok": true,
+      "ok": false,
       "detail": {
         "at": "2026-12-21T03:16:08.523Z",
         "sites_with_name": 12444
