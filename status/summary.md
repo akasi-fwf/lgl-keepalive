@@ -1,4 +1,4 @@
-Checked 2026-12-22 09:47 UTC
+Checked 2026-12-22 09:48 UTC
 
 | Check | Result | Detail |
 |---|---|---|
@@ -11,7 +11,7 @@ Checked 2026-12-22 09:47 UTC
 | Ingest watchdog reports healthy | ✅ | `{"last_restart": null, "state": "young"}` |
 | Feed discovery ran in the last 30 min | ✅ | `{"at": "2026-12-22T09:45:05.838Z", "found": 11202}` |
 | Story Hub pictures job ran in the last 30 min | ✅ | `{"at": "2026-12-22T09:46:08.330Z", "filled_total": 93901}` |
-| Outlet names job ran in the last 30 min | ✅ | `{"at": "2026-12-22T09:36:58.588Z", "sites_with_name": 12490}` |
+| Outlet names job ran in the last 30 min | ✅ | `{"at": "2026-12-22T09:47:32.490Z", "sites_with_name": 12493}` |
 | Sitemaps are served | ✅ | `{"site": 200, "places_and_stories": 200, "urls": 6506}` |
 | Story Hubs built in the last 45 min | ✅ | `{"ran": "2026-12-22T09:37:00.032Z", "created": 19}` |
 | Live wire has at least 100 stories | ✅ | `{"items": 300}` |

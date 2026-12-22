@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T09:47:14.122737+00:00",
+  "checked_at": "2026-12-22T09:48:50.896253+00:00",
   "ok": true,
   "results": [
     {
@@ -83,8 +83,8 @@
       "check": "Outlet names job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-22T09:36:58.588Z",
-        "sites_with_name": 12490
+        "at": "2026-12-22T09:47:32.490Z",
+        "sites_with_name": 12493
       }
     },
     {
