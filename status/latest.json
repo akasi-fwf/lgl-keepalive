@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T06:29:55.099879+00:00",
+  "checked_at": "2026-12-22T06:43:59.035988+00:00",
   "ok": true,
   "results": [
     {
@@ -11,9 +11,9 @@
       "check": "Backend running current code",
       "ok": true,
       "detail": {
-        "booted": "2026-12-22T06:18:31.076Z",
+        "booted": "2026-12-22T06:37:47.818Z",
         "changed_since_boot": [],
-        "checked": "2026-12-22T06:18:31.076Z",
+        "checked": "2026-12-22T06:37:47.818Z",
         "last_restart": null,
         "up_to_date": true
       }
@@ -22,8 +22,8 @@
       "check": "Core feeds collected in the last 30 min",
       "ok": true,
       "detail": {
-        "latest_check_at": "2026-12-22T06:28:52.272Z",
-        "healthy": 150,
+        "latest_check_at": "2026-12-22T06:43:50.865Z",
+        "healthy": 152,
         "feeds": 179
       }
     },
@@ -41,18 +41,18 @@
       "check": "At least 200 headlines collected in the last hour",
       "ok": true,
       "detail": {
-        "headlines_1h": 1568,
-        "headlines_24h": 206850,
-        "outlets_24h": 12739
+        "headlines_1h": 1424,
+        "headlines_24h": 205813,
+        "outlets_24h": 12723
       }
     },
     {
       "check": "Global Pulse 100 rebuilt in the last 60 min",
       "ok": true,
       "detail": {
-        "updated": "2026-12-22 06:16:44.056Z",
-        "events": 267,
-        "reports": 6174
+        "updated": "2026-12-22 06:41:34.537Z",
+        "events": 251,
+        "reports": 6142
       }
     },
     {
@@ -67,7 +67,7 @@
       "check": "Feed discovery ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-22T06:25:00.864Z",
+        "at": "2026-12-22T06:40:02.698Z",
         "found": 11202
       }
     },
@@ -75,7 +75,7 @@
       "check": "Story Hub pictures job ran in the last 30 min",
       "ok": true,
       "detail": {
-        "at": "2026-12-22T06:26:09.580Z",
+        "at": "2026-12-22T06:41:02.592Z",
         "filled_total": 93787
       }
     },
