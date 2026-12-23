@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T21:19:09.289017+00:00",
+  "checked_at": "2026-12-23T21:19:49.293576+00:00",
   "ok": true,
   "results": [
     {
@@ -41,9 +41,9 @@
       "check": "At least 200 headlines collected in the last hour",
       "ok": true,
       "detail": {
-        "headlines_1h": 1618,
-        "headlines_24h": 202604,
-        "outlets_24h": 12611
+        "headlines_1h": 1641,
+        "headlines_24h": 202659,
+        "outlets_24h": 12607
       }
     },
     {
