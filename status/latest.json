@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-24T07:29:57.516890+00:00",
+  "checked_at": "2026-12-24T07:44:10.923025+00:00",
   "ok": false,
   "results": [
     {
       "check": "Website loads",
       "ok": false,
-      "detail": "HTTP 202"
+      "detail": "HTTP 0"
     },
     {
       "check": "Backend running current code",
       "ok": false,
-      "detail": "Expecting value: line 1 column 1 (char 0)"
+      "detail": "HTTP Error 503: Service Temporarily Unavailable"
     },
     {
       "check": "Core feeds collected in the last 30 min",
@@ -52,7 +52,7 @@
     {
       "check": "Ingest watchdog reports healthy",
       "ok": false,
-      "detail": "Expecting value: line 1 column 1 (char 0)"
+      "detail": "HTTP Error 503: Service Temporarily Unavailable"
     },
     {
       "check": "Feed discovery ran in the last 30 min",
@@ -82,8 +82,8 @@
       "check": "Sitemaps are served",
       "ok": false,
       "detail": {
-        "site": 202,
-        "places_and_stories": 202,
+        "site": 0,
+        "places_and_stories": 0,
         "urls": 0
       }
     },
